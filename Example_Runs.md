@@ -3,18 +3,18 @@
 ## Run step_1__single_api_call
 
 ```sh
-uv run purpygent
+uv run step_1__single_api_call.py
 ```
 
 ```text
-An AI agent is a computer system that acts autonomously, making decisions and taking actions based on its programming, learning, and interactions with its environment, often with the goal of achieving a specific objective or goal.
+An AI agent is a software program that uses artificial intelligence and machine learning algorithms to make decisions, take actions, and interact with its environment in a way that mimics human-like intelligence, often with the goal of achieving a specific objective or outcome.
 ```
 
 
 ## Run step_2__track_conversation
 
 ```sh
-uv run purpygent
+uv run step_2a__track_conversation.py
 ```
 
 ```text
@@ -31,7 +31,7 @@ You> exit
 ## Run step_2b__broken_conversation
 
 ```sh
-uv run purpygent
+uv run step_2b__break_conversation.py
 ```
 
 ```text
