@@ -523,6 +523,7 @@ This table assumes the port has not been changed.
 
 From `omlx/settings.py`:
 
+```text
 OMLX_HOST
 OMLX_PORT
 OMLX_LOG_LEVEL
@@ -556,6 +557,7 @@ OMLX_MARKITDOWN_EXPOSE_MODEL
 OMLX_MARKITDOWN_PDF_PROCESSING_ENGINE
 HF_HUB_CACHE
 HF_HOME
+```
 
 
 ### Persisting macOS memory fence settings between reboots
