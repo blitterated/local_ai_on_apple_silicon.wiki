@@ -8,9 +8,6 @@ It's abridged a bit.
 
 ```text
 """
-Can you make a new directory in the current folder here that is for a snake game that I'm about to create?
-
-
 You: Can you make a new directory in the current folder here that is for a snake game that I'm about to create?
 
 Agent: Nice to meet you, Tim. What would you like the new directory to be named? I can create one called
