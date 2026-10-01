@@ -407,12 +407,3 @@ To play, just run:
 2026-09-28 20:40:30,020 - omlx.scheduler - INFO - [-] - Cache phase timings: boundary_capture_extract=0.3ms/3, boundary_capture_sync=20.4ms/3, boundary_snapshot_save=24.3ms/3, cleanup_finished_sync=73.0ms/11, prefix_cache_lookup=3.3ms/11, prefix_cache_reconstruct=117.3ms/10, store_cache_main_boundary=71.4ms/11, store_cache_main_collect=0.2ms/11, store_cache_main_dispatch=0.9ms/11, store_cache_worker_sync=0.4ms/10
 2026-09-28 20:40:30,021 - omlx.server - INFO - [-] - Chat completion: model=Qwen3.8-27B-8bit, 380 tokens in 23.44s (16.2 tok/s), prompt: 9013, finish_reason=stop, max_tokens=32768, request_max_tokens=None
 ```
-
-
-https://github.com/benjajaja/mdfried/releases/latest/mdfried_macos_aarch64
-https://github.com/benjajaja/mdfried/releases/download/v0.22.6/mdfried_macos_aarch64
-
-curl -s https://api.github.com/repos/benjajaja/mdfried/releases/latest | jq -r '.tag_name'
-
-
-
